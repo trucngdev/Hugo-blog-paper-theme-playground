@@ -7,3 +7,7 @@ theme = 'paper'
 instagram = 'truc.ngng'
 name = 'Truc'
 bio = 'A little girl on her software engineer journey'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
