@@ -1,0 +1,9 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Tech corner of Truc'
+theme = 'paper'
+
+[params]
+instagram = 'truc.ngng'
+name = 'Truc'
+bio = 'A little girl on her software engineer journey'
