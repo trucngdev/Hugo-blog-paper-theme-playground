@@ -1,6 +1,5 @@
 +++
 date = '2026-12-17T21:34:56+07:00'
-draft = true
 title = 'My First Post'
 description = "Guide to emoji usage in Hugo"
 tags = [
